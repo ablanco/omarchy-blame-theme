@@ -42,6 +42,10 @@ Nine curated wallpapers sourced from *BLAME!* color plates, *BLAME! and So On*, 
 
 Cycle backgrounds with `omarchy theme bg next` (or `Super + Ctrl + Space`).
 
+### Companion intros
+
+Each background ships a tailored 5-second H.264 intro video in `backgrounds/intros/` that plays when switching themes, picking a background, or logging in, settling cleanly onto the still image (caustic rays and bubbles, Netsphere scanline and pulsing Safeguard panel, drifting concrete mist, rolling industrial fog, crimson power surge, Gravitational Beam ignition, awakening water shimmer, organic cocoon pulse, and falling snow). Toggle them with `omarchy theme bg intro toggle`.
+
 ## Installation
 
 ```bash
